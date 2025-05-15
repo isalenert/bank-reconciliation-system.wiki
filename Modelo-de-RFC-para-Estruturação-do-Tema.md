@@ -27,9 +27,8 @@ Este documento descreve o desenvolvimento de um sistema de conciliação bancár
 Desenvolver um sistema que realize a conciliação bancária automática entre extratos bancários e registros internos.
 - **Secundários:** 
 1. Permitir mapeamento flexível de colunas (suporte a múltiplos formatos de arquivo).
-2. Gerar relatórios detalhados de transações conciliadas, pendentes e divergentes.
-3. Oferecer sugestões de ajustes para discrepâncias não resolvidas automaticamente.
-4. Garantir integração simples com sistemas existentes (via APIs ou arquivos padrão como CSV/Excel). 
+2. Gerar relatórios detalhados de transações não conciliadas e divergentes.
+3. Oferecer sugestões de ajustes para discrepâncias não resolvidas automaticamente. 
 
 ---
 
@@ -37,13 +36,13 @@ Desenvolver um sistema que realize a conciliação bancária automática entre e
 **Tema do Projeto:** Ferramenta de conciliação bancária com suporte a formatos variados de planilhas.  
 **Detalhes do Tema**:  
 O projeto consiste no desenvolvimento de uma **ferramenta de software** que automatiza o processo de conciliação bancária, comparando transações financeiras registradas em sistemas internos (como ERPs) com extratos bancários. O produto será capaz de:  
-- **Processar múltiplos formatos de arquivos** (CSV, Excel, OFX, JSON).  
+- **Processar múltiplos formatos de arquivos** (CSV e PDF).  
 - **Mapear colunas dinamicamente** (através de uma interface intuitiva).  
 - **Realizar pareamento inteligente** usando combinações de dados (ID único, data, valor, descrição).  
 - **Gerar relatórios de divergências** e sugerir ajustes contábeis.  
 
 **Público-Alvo**:  
-- Departamentos financeiros de pequenas e médias empresas.  
+- Departamentos financeiros de pequenas empresas.  
 - Contadores e escritórios de contabilidade.  
 - Desenvolvedores de sistemas de gestão financeira.  
 
@@ -75,12 +74,10 @@ O projeto **não abordará**:
    - Assume que todos os valores estão na moeda local (ex.: BRL).  
 
 4. **Sistemas Legados sem Exportação de Dados**  
-   - Requer que o usuário possa extrair dados em formatos compatíveis (CSV, Excel, etc.).  
+   - Requer que o usuário possa extrair dados em formato compatível (CSV).  
 
 5. **Conciliação entre Múltiplas Contas Simultâneas**  
-   - Versão inicial focará em conciliar **um extrato bancário × um sistema interno** por vez.  
-
-**Observação**: Essas limitações podem ser revistas em versões futuras, conforme feedback dos usuários e recursos disponíveis.  
+   - Versão inicial focará em conciliar **um extrato bancário × um sistema interno** por vez.   
 
 ---
 
@@ -114,7 +111,7 @@ O projeto **não abordará**:
     - Divergências (valores/descrições inconsistentes).  
 
 - **RF07 – Exportação de Resultados**  
-  - Permitir download do relatório em CSV, Excel ou PDF.  
+  - Permitir download do relatório em CSV e PDF.  
 
 - **RF08 – Sugestões de Ajuste**  
   - Identificar transações faltantes e sugerir lançamentos (ex.: tarifa não registrada).  
