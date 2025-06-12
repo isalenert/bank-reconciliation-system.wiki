@@ -208,7 +208,36 @@ Separação entre:
 ---
 
 ### **4. Próximos Passos**  
+Este plano de ação detalha as etapas subsequentes para a concepção, desenvolvimento e entrega do projeto, alinhando-se às melhores práticas e ferramentas de engenharia de software estipuladas. O projeto será gerenciado utilizando um quadro Kanban no GitHub Projects para controle de fluxo e visibilidade das tarefas.
 
+Etapa 1: Planejamento e Estruturação do Projeto
+O que será feito:
+Elaboração da Apresentação de Defesa: Será criado um conjunto de slides detalhando o problema da conciliação manual, a solução automatizada proposta, a arquitetura do sistema utilizando o modelo C4 (níveis de Contexto e Contêineres), e a stack tecnológica escolhida.
+Configuração do Ambiente de Projeto: Será criado um repositório Git no GitHub para versionamento do código-fonte. O gerenciamento das tarefas será realizado através do GitHub Projects, configurado com um quadro Kanban para visualizar o fluxo de trabalho. A Wiki do repositório será iniciada para servir como a central de documentação do projeto.
+Stack Envolvida: GitHub (Repository, Projects, Wiki).
+
+Etapa 2: Desenvolvimento do Core da Aplicação e Backend
+O que será feito:
+Implementação do Motor de Processamento: Utilizando Python e a biblioteca Pandas, serão desenvolvidas as funções para ler, interpretar e padronizar os dados de arquivos CSV e PDF. O desenvolvimento seguirá a metodologia TDD (Test-Driven Development), onde os testes unitários são escritos antes do código funcional.
+Desenvolvimento do Algoritmo de Conciliação: Serão implementadas as regras de negócio para o pareamento de transações, com lógica para identificar correspondências por ID único ou por uma combinação de Data, Valor e similaridade da Descrição.
+Containerização da Aplicação: Será criado um Dockerfile para encapsular a aplicação Python e todas as suas dependências, garantindo portabilidade e um ambiente de execução consistente.
+Configuração da Integração Contínua (CI): Um workflow será configurado no GitHub Actions para automatizar a execução de testes a cada commit. A ferramenta SonarCloud será integrada a este pipeline para realizar análise estática de código, monitorando a qualidade e a segurança do software.
+Stack Envolvida: Python, Pandas, PyPDF2, TDD, Docker, GitHub Actions, SonarCloud.
+
+Etapa 3: Construção da API e da Interface do Usuário (Frontend)
+O que será feito:
+Desenvolvimento da API REST: Utilizando o framework FastAPI em Python, serão criados os endpoints RESTful que expõem as funcionalidades do core (upload, processamento, conciliação). A API será configurada para se comunicar com um banco de dados PostgreSQL.
+Desenvolvimento da Interface Web (Frontend): Com React e TypeScript, será construída uma Single Page Application (SPA). Serão desenvolvidos os componentes visuais para: (1) upload de arquivos com funcionalidade drag-and-drop; (2) mapeamento interativo das colunas dos arquivos; (3) exibição dos resultados da conciliação e opção para download dos relatórios.
+Documentação da API: Os endpoints da API, incluindo parâmetros, corpos de requisição e modelos de resposta, serão detalhadamente documentados na Wiki do GitHub, seguindo padrões como o OpenAPI (Swagger).
+Stack Envolvida: FastAPI (Python), PostgreSQL, React, TypeScript.
+
+Etapa 4: Infraestrutura, Implantação e Finalização
+O que será feito:
+Provisionamento da Infraestrutura como Código (IaC): Utilizando Terraform, serão escritos scripts declarativos para provisionar de forma automatizada a infraestrutura necessária em um provedor de nuvem como a AWS. Isso inclui a instância de banco de dados (RDS) e o serviço para execução de contêineres (ECS).
+Automação do Deploy Contínuo (CD): O workflow do GitHub Actions será estendido para criar um pipeline de entrega contínua. Após a aprovação dos testes, o pipeline irá automaticamente construir as imagens Docker do frontend e do backend, enviá-las para um registro de contêineres e implantar as novas versões na nuvem.
+Testes de Integração: Serão executados testes de ponta a ponta (E2E) para validar o fluxo completo do sistema, garantindo a comunicação correta entre o frontend e o backend no ambiente de produção.
+Consolidação da Documentação: Toda a documentação na Wiki será revisada e finalizada, incluindo guias de uso para o usuário final e instruções técnicas para a manutenção e o deploy do sistema.
+Stack Envolvida: Terraform, AWS (ou outro provedor cloud), Docker, GitHub Actions.
 
   
 
