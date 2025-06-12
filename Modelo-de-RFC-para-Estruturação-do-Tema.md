@@ -187,14 +187,10 @@ Separação entre:
 **Modelos C4:**
 
 1. Contexto
-![deepseek_mermaid_20250515_a99b9a](https://github.com/user-attachments/assets/6737fe60-2db1-498f-9305-fdd4ae28192c)
+![](https://plantuml.com/plantuml/img/ZLB1IWCn4BtdAyR5mnOgFTYJsDAobbOGBMvBZoLinZQOJMfc5gf_uxVuOsRfhcp5W9SmcJUyUUyn4sBfkIgD86GWF4WlsNcmpg9WpGOXryHOIb08S_He2orBjEpW2lBt6eBCMSOZ2s7mXI4WNk_s34fxB5WxAyI5jeMf0iDjDXnam_7lnhQX60knH4_EfckglZwzTdr8sZBfmwL2AlpefmNA0PtqrIZB7OsIkZBQleQg9quIqyQ4mZCBWJpchhEi7Jdu85eVf86t2c7NJ8EIoX5WW5s1H8x-gMJgI_c1zYybPr17oLaVGbxehOCKZpSmtUIGN_SYkyKpcawaqJJMTCeHYxqT9OlLQZcedpn2MxF6kA8-styRNDdPE5tUnnpaYwVDzc4sdptUfUmhx8a9MXKkzni0)
 
 2. Contêineres
-![deepseek_mermaid_20250515_6b2e45](https://github.com/user-attachments/assets/e150f792-3874-4564-9855-a8ed4c5b865f)
-
-3. Componentes
-![deepseek_mermaid_20250515_041716](https://github.com/user-attachments/assets/abed4946-52b2-4b1a-ae63-a623d7327dec)
-
+![]((https://plantuml.com/plantuml/img/ZLB1IWCn4BtdAyR5mnOgFTYJsDAobbOGBMvBZoLinZQOJMfc5gf_uxVuOsRfhcp5W9SmcJUyUUyn4sBfkIgD86GWF4WlsNcmpg9WpGOXryHOIb08S_He2orBjEpW2lBt6eBCMSOZ2s7mXI4WNk_s34fxB5WxAyI5jeMf0iDjDXnam_7lnhQX60knH4_EfckglZwzTdr8sZBfmwL2AlpefmNA0PtqrIZB7OsIkZBQleQg9quIqyQ4mZCBWJpchhEi7Jdu85eVf86t2c7NJ8EIoX5WW5s1H8x-gMJgI_c1zYybPr17oLaVGbxehOCKZpSmtUIGN_SYkyKpcawaqJJMTCeHYxqT9OlLQZcedpn2MxF6kA8-styRNDdPE5tUnnpaYwVDzc4sdptUfUmhx8a9MXKkzni0))
 
 #### **3.3. Stack Tecnológica**  
 - **Linguagens:** Python.  
